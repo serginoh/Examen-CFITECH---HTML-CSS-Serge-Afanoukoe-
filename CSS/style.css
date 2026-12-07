@@ -35,36 +35,42 @@ header {
 }
 
 
-nav ul {
+/* Barre de navigation */
+
+
+.nav-links {
     display: flex;
     gap: 10px;
     list-style: none;
 }
 
-nav a {
+.nav-links a {
     text-decoration: none;
     color: black;
+    position: relative;
     font-weight: 500;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-ul.nav-links :hover {
+.nav-links :hover {
     color: purple;
 }
 
 /* animation de la nav  */
 /* Transition 1 : soulignement au survol */
-ul.nav-links a::after {
+.nav-links a::after {
     content: '';
     position: absolute;
     bottom: 0;
     left: 0;
     width: 0;
     height: 2px;
+    background-color: purple;
     transition: width 0.3s ease;
 }
 
-ul.nav-links :hover::after,
-ul.nav-links .active::after {
+.nav-links a:hover::after
+{
     width: 100%;
 }
 
@@ -113,18 +119,18 @@ ul.nav-links .active::after {
 
 .button-hero {
     width: 200px;
-    background: #644f75;
+    background: #9e78b4;
     color: white;
     padding: 0.9rem 2.2rem;
     border-radius: 40px;
     text-decoration: none;
-    border: 1px solid;
+  border: 1px solid rgba(255,255,255,0.35);
     transition: 0.3s;
 }
 
-.button-hero :hover {
-    background: white;
-    color: #6b4ee6;
+.button-hero:hover {
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
 }
 
 /* Section About */
