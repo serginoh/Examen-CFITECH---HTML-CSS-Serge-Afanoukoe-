@@ -58,21 +58,26 @@ header {
 
 /* animation de la nav  */
 /* Transition 1 : soulignement au survol */
-.nav-links a::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background-color: purple;
-    transition: width 0.3s ease;
+.nav-links a {
+  position: relative;
 }
 
-.nav-links a:hover::after
-{
-    width: 100%;
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%; 
+  transform: translateX(-50%); 
+  width: 0;
+  height: 2px;
+  background-color: purple;
+  transition: width 0.3s ease;
 }
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
 
 /* menu burger */
 
@@ -124,7 +129,7 @@ header {
     padding: 0.9rem 2.2rem;
     border-radius: 40px;
     text-decoration: none;
-  border: 1px solid rgba(255,255,255,0.35);
+    border: 1px solid rgba(255,255,255,0.35);
     transition: 0.3s;
 }
 
