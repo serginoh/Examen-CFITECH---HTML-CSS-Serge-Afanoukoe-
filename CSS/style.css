@@ -53,7 +53,7 @@ nav a :hover {
 
 .burger {
     display: none;
-    font-size: 1.9.rem;
+    font-size: 1.9rem;
     cursor: pointer;
 }
 
@@ -64,12 +64,13 @@ nav a :hover {
 /* La partie hero */
 
 .hero {
-    background: linear-gradient(#736dcc 20%, #9b65ac 40%, #6e4575 100%);
+  background: linear-gradient(160deg, #6b4ee6 0%, #9b59b6 40%, #e056a0 100%);
     display: flex;
     color: white;
-    min-height: 92vh;
+    min-height: 100vh;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     text-align: center;
     padding: 3rem 5%;
 }
@@ -88,8 +89,7 @@ nav a :hover {
 
 .hero p {
     max-width: 520px;
-    opacity: 0.85;
-    margin-bottom: 2rem;
+    margin-bottom: 10px;
     font-size: 1.05rem;
 }
 
@@ -323,5 +323,27 @@ textarea::placeholder {
 .submit:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Mon FOOTER */
+
+footer {
+    display: flex;
+    background: #1a1a2e;
+    color: #aaa;
+    padding: 1.5rem 6%;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+.footer-liens a {
+  color: #aaa;
+  text-decoration: none;
+  margin-left: 1.5rem;
+}
+
+.footer-liens a:hover {
+  color: white;
 }
 
