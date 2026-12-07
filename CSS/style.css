@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {scroll-behavior: smooth;}
+
+
+/* Travail sur le header */
+
+header {
+    background: white;
+    padding: 1rem 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 500;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    color: purple;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500 ;
+    transition: color 0.2s;
+}
+
+nav a :hover{ color: purple;}
+
+.burger {
+    display: none;
+    font-size: 1.9.rem;
+    cursor: pointer;
+}
+
+#menu-toggle { 
+    display: none;
+}
+
+ /* La partie hero */
