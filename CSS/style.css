@@ -292,18 +292,19 @@ label {display: block;
 margin-bottom: 5px;
 font-size:  0.9rem;}
 
-input, textarea { width: 100%;
+input, textarea { 
+width: 100%;
 padding: 0.9rem 1rem;
 border: none;
 border-radius: 14px;
 color: white;
 margin-bottom: 16px;
 }
-
+/* 
 input::placeholder,
 textarea::placeholder {
-  color: rgba(255,255,255,0.7);
-}
+
+} */
 
 .submit {
   width: 100%;
@@ -318,3 +319,9 @@ textarea::placeholder {
   margin-top: 0.5rem;
   transition: 0.3s;
 }
+
+.submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
