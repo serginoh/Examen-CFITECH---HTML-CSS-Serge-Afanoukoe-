@@ -76,16 +76,14 @@ nav a :hover {
 
 .hero small {
     letter-spacing: 3px;
-    font-size: 0.90rem;
-    opacity: 0.90;
-
+    font-size: 0.9rem;
+    opacity: 0.9;
 }
 
 .hero h1 {
     font-size: 3.6rem;
     line-height: 1.05;
     font-weight: 700;
-
 }
 
 .hero p {
@@ -93,7 +91,6 @@ nav a :hover {
     opacity: 0.85;
     margin-bottom: 2rem;
     font-size: 1.05rem;
-
 }
 
 .button-hero {
@@ -111,8 +108,6 @@ nav a :hover {
     background: white;
     color: #6b4ee6;
 }
-
-
 
 /* Section About */
 
@@ -155,13 +150,14 @@ nav a :hover {
     object-fit: cover;
 }
 
-.about-text h3 {font-size: 1.6rem;
-margin-bottom: 1rem;}
+.about-text h3 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
 
 .about-text p {
     margin-bottom: 1rem;
     line-height: 1.8;
-
 }
 
 .competences {
@@ -171,13 +167,88 @@ margin-bottom: 1rem;}
     margin-top: 1.5rem;
 }
 
-.competence {background: #f7f9fb ;
-color: #5a2dff;
-padding: 0.45rem 1rem;
-border-radius: 20px;
-transition: 0.2s}
+.competence {
+    background: #f7f9fb;
+    color: #5a2dff;
+    padding: 0.45rem 1rem;
+    border-radius: 20px;
+    transition: 0.2s;
+}
 
 .competence:hover {
     background: #7c4dff;
     color: white;
 }
+
+/* La Partie portfolio */
+
+.portfolio {
+    padding: 5rem 6%;
+}
+
+.portfolio-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.4rem;
+}
+
+.card-content h3 {
+    margin-bottom: 0.6rem;
+
+}
+
+.card-content p {
+    color: #666;
+    opacity: 0.8;
+    line-height: 1.6;
+
+}
+
+.elements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+
+}
+
+.element {
+    background: #f3f3f3;
+    padding: 0.35rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    transition: 0.2s;
+}
+
+.element:hover {
+    background: #7c4dff;
+    color: white;
+}
+
