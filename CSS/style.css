@@ -420,3 +420,16 @@ footer {
   }
 
 
+  .about-1 {
+    flex-direction: column;
+  }
+
+  .about-1 img {
+    width: 100%;
+  }
+
+  .about-1 {
+    grid-template-columns: 1fr;
+  }
+
+
