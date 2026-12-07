@@ -4,12 +4,14 @@
     box-sizing: border-box;
 }
 
-html {scroll-behavior: smooth;}
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-  font-family: system-ui, Arial, Helvetica, sans-serif;
-  color: #1a1a1a;
-  background: #fff;
+    font-family: system-ui, Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+    background: #fff;
 }
 
 /* Travail sur le header */
@@ -23,7 +25,7 @@ header {
     top: 0;
     position: sticky;
     z-index: 500;
-    box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.05);
 }
 
 .logo {
@@ -41,11 +43,13 @@ nav ul {
 nav a {
     text-decoration: none;
     color: black;
-    font-weight: 500 ;
+    font-weight: 500;
     transition: color 0.2s;
 }
 
-nav a :hover{ color: purple;}
+nav a :hover {
+    color: purple;
+}
 
 .burger {
     display: none;
@@ -53,14 +57,14 @@ nav a :hover{ color: purple;}
     cursor: pointer;
 }
 
-#menu-toggle { 
+#menu-toggle {
     display: none;
 }
 
- /* La partie hero */
+/* La partie hero */
 
- .hero { 
-    background: linear-gradient( #736dcc 20%, #9b65ac 40%, #6e4575 100%);
+.hero {
+    background: linear-gradient(#736dcc 20%, #9b65ac 40%, #6e4575 100%);
     display: flex;
     color: white;
     min-height: 92vh;
@@ -94,20 +98,86 @@ nav a :hover{ color: purple;}
 
 .button-hero {
     width: 200px;
-    background: #644f75 ;
+    background: #644f75;
     color: white;
     padding: 0.9rem 2.2rem;
     border-radius: 40px;
     text-decoration: none;
-    border: 1px solid; 
+    border: 1px solid;
     transition: 0.3s;
 }
 
 .button-hero :hover {
-  background: white;
-  color: #6b4ee6;
+    background: white;
+    color: #6b4ee6;
 }
 
 
 
+/* Section About */
 
+.about {
+    padding: 5rem 6%;
+    background: #f7f9fb;
+}
+
+.about h2,
+.portfolio h2,
+.contact h2 {
+    text-align: center;
+    color: #7c4dff;
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+}
+
+.about h2::after,
+.portfolio h2::after,
+.contact h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #7c4dff;
+    margin: 0.6rem auto;
+}
+
+.about-1 {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-1 img {
+    width: 42%;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.about-text h3 {font-size: 1.6rem;
+margin-bottom: 1rem;}
+
+.about-text p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+
+}
+
+.competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 1.5rem;
+}
+
+.competence {background: #f7f9fb ;
+color: #5a2dff;
+padding: 0.45rem 1rem;
+border-radius: 20px;
+transition: 0.2s}
+
+.competence:hover {
+    background: #7c4dff;
+    color: white;
+}
