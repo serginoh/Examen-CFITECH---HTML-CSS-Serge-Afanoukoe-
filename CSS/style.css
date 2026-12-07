@@ -252,3 +252,48 @@ nav a :hover {
     color: white;
 }
 
+
+/* La partie contact */
+
+.contact {
+   background: linear-gradient(#736dcc 20%, #9b65ac 40%, #6e4575 100%);
+   color: white;
+   padding: 5rem 6%;
+   text-align: center;
+
+}
+
+.contact p {
+    max-width: 600px;
+    margin : 0 auto 2rem;
+    opacity : 0.9;
+}
+
+form { 
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+
+}
+
+.formulaire {
+    display: flex;
+    gap : 10px;
+    margin-bottom: 1rem;
+}
+
+.formulaire > div {
+    flex: 1;
+}
+
+label {display: block;
+margin-bottom: 5px;
+font-size:  0.9rem;}
+
+input, textarea { width: 100%;
+padding: 0.9rem 1rem;
+border: none;
+border-radius: 14px;
+}
+
+
