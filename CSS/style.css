@@ -34,6 +34,7 @@ header {
     font-size: 1.3rem;
 }
 
+
 nav ul {
     display: flex;
     gap: 10px;
@@ -44,12 +45,30 @@ nav a {
     text-decoration: none;
     color: black;
     font-weight: 500;
-    transition: color 0.2s;
 }
 
-nav a :hover {
+ul.nav-links :hover {
     color: purple;
 }
+
+/* animation de la nav  */
+/* Transition 1 : soulignement au survol */
+ul.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    transition: width 0.3s ease;
+}
+
+ul.nav-links :hover::after,
+ul.nav-links .active::after {
+    width: 100%;
+}
+
+/* menu burger */
 
 .burger {
     display: none;
@@ -72,7 +91,6 @@ nav a :hover {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 3rem 5%;
 }
 
 .hero small {
@@ -89,7 +107,7 @@ nav a :hover {
 
 .hero p {
     max-width: 520px;
-    margin-bottom: 10px;
+    margin-bottom: 2rem;
     font-size: 1.05rem;
 }
 
