@@ -56,6 +56,10 @@ header {
     color: purple;
 }
 
+.footer-liens :hover {
+        color: purple;
+}
+
 /* animation de la nav  */
 /* Transition 1 : soulignement au survol */
 .nav-links a {
@@ -328,13 +332,15 @@ width: 100%;
 padding: 0.9rem 1rem;
 border: none;
 border-radius: 14px;
-color: white;
 margin-bottom: 16px;
+opacity: 0.2;
 }
 
 
 input::placeholder,
 textarea::placeholder {
+    color: rgba(255,255, 255, 0.7);
+
 
 } 
 
@@ -378,6 +384,29 @@ footer {
 .footer-liens a:hover {
   color: white;
 }
+
+/* animation du footer */
+
+.footer-liens a {
+  position: relative;
+}
+
+.footer-liens a::after {
+    content: '';
+    margin-top:  2px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #6a11cb;
+    transition: width 0.3s ease;
+}
+
+.footer-liens a:hover::after {
+  width: 100%;
+}
+
 
 
 /* RESPONSIVE */
